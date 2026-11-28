@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>幻化衣柜</name>
+  <name>幻化衣柜 (Transmog Wardrobe)</name>
   <author>codexvn</author>
   <packageId>codexvn.transmogwardrobe</packageId>
   <description>
@@ -19,6 +19,22 @@
     界面代码移植自 Choose Your Outfit（作者 OELS），原作品（https://github.com/oelsart/ChooseYourOutfit）与本 mod 均采用 CC BY-NC-SA 4.0 许可。
 
     源码: https://github.com/codexvn/Rimworld_Mod_TransmogWardrobe
+
+    A companion mod for Transmog (Fork). It replaces the apparel list that opens from the Add button on the transmog tab with a graphical window where you pick an appearance by apparel layer and body part. Transmog itself is left unchanged.
+
+    Features:
+    - The left column filters every apparel item this pawn can wear by layer and by name; the number after a name is how many exist on the current map
+    - The right column is a body diagram: left-click a body part to filter the list, right-click one to pick apparel directly
+    - The middle column shows the result on the pawn and can be rotated; the Selected list lets you adjust the color and style of each item, and clicking an item removes it
+    - Changes apply immediately, and all changes made while the window is open share a single Transmog undo step
+    - Apparel that overlaps the layers of selected items is sorted after the other candidates and marked
+    - The interface is available in Simplified Chinese and English
+
+    Requires Transmog (Fork) and Harmony. Choose Your Outfit is optional; without it there is no body diagram.
+
+    The interface code is adapted from Choose Your Outfit by OELS (https://github.com/oelsart/ChooseYourOutfit); the outfit policy features of the original were left out. Both the original work and this mod are licensed under CC BY-NC-SA 4.0.
+
+    Source: https://github.com/codexvn/Rimworld_Mod_TransmogWardrobe
   </description>
   <supportedVersions>
     <li>1.7</li>
