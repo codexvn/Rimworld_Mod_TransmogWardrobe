@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <OutputType>Library</OutputType>
+    <AssemblyName>TransmogWardrobe</AssemblyName>
+    <RootNamespace>TransmogWardrobe</RootNamespace>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>publish\1.7\Assemblies\</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>F:\SteamLibrary\steamapps\common\RimWorld\Assembly-CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <!-- 1.7 起 UnityEngine.* 类型定义于游戏根目录 UnityStubs.dll -->
+    <Reference Include="UnityStubs">
+      <HintPath>F:\SteamLibrary\steamapps\common\RimWorld\UnityStubs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>F:\SteamLibrary\steamapps\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- 组装可部署的 mod 目录：About / Languages / LICENSE 随构建复制到 publish -->
+  <Target Name="Package" AfterTargets="Build">
+    <ItemGroup>
+      <MetaFiles Include="$(MSBuildProjectDirectory)\About\**\*" />
+      <LangFiles Include="$(MSBuildProjectDirectory)\Languages\**\*" />
+      <LicenseFile Include="$(MSBuildProjectDirectory)\LICENSE" />
+    </ItemGroup>
+    <Copy SourceFiles="@(MetaFiles)" DestinationFolder="$(OutputPath)..\..\About\%(RecursiveDir)" />
+    <Copy SourceFiles="@(LangFiles)" DestinationFolder="$(OutputPath)..\..\Languages\%(RecursiveDir)" />
+    <Copy SourceFiles="@(LicenseFile)" DestinationFolder="$(OutputPath)..\..\" />
+    <Delete Files="$(OutputPath)$(AssemblyName).pdb" ContinueOnError="true" />
+  </Target>
+
+</Project>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TransmogWardrobe.Title>幻化外观：{0}</TransmogWardrobe.Title>
+  <TransmogWardrobe.AllLayers>所有层级</TransmogWardrobe.AllLayers>
+  <TransmogWardrobe.NoApparels>这个身体部位没有可穿的服装</TransmogWardrobe.NoApparels>
+  <TransmogWardrobe.Selected>已选择</TransmogWardrobe.Selected>
+  <TransmogWardrobe.NothingSelected>还没有选择。点击左侧的服装，或右键人体部位。</TransmogWardrobe.NothingSelected>
+  <TransmogWardrobe.Edit>编辑颜色与风格</TransmogWardrobe.Edit>
+  <TransmogWardrobe.Remove>点击移除</TransmogWardrobe.Remove>
+  <TransmogWardrobe.Tip.Search>按名称筛选列表中的服装。</TransmogWardrobe.Tip.Search>
+  <TransmogWardrobe.Conflict>撞层</TransmogWardrobe.Conflict>
+  <TransmogWardrobe.MenuSelected>已选择，点击移除</TransmogWardrobe.MenuSelected>
+  <TransmogWardrobe.ConflictsWith>与以下已选服装撞层：{0}</TransmogWardrobe.ConflictsWith>
+  <TransmogWardrobe.CannotWear>这个殖民者没有可以穿戴它的身体部位。</TransmogWardrobe.CannotWear>
+  <TransmogWardrobe.Tip.ApparelCount>本地图上的数量，包括仓库里的、殖民者身上的和时装架上的。</TransmogWardrobe.Tip.ApparelCount>
+  <TransmogWardrobe.Tip.BodyPartClick>左键：只显示能穿到这个部位的服装。</TransmogWardrobe.Tip.BodyPartClick>
+  <TransmogWardrobe.Tip.BodyPartRightClick>右键：为这个部位挑选幻化外观。</TransmogWardrobe.Tip.BodyPartRightClick>
+</LanguageData>

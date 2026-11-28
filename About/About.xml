@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>幻化衣柜</name>
+  <author>codexvn</author>
+  <packageId>codexvn.transmogwardrobe</packageId>
+  <description>
+    为「Transmog (Fork)」制作的辅助 mod：把幻化页「添加」按钮弹出的服装列表，换成按装备层级和身体部位挑选外观的图形化窗口。Transmog 本体不做任何改动。
+
+    功能：
+    - 左栏用装备层级和名称搜索筛选出这个殖民者能穿的服装，名称后的数字是本地图上现有的数量
+    - 右栏是身体线稿，左键部位筛选服装，右键部位直接挑选
+    - 中栏显示殖民者的实际效果，可以旋转；「已选择」列表里可以逐件调整颜色与风格，点击即可移除
+    - 点选即时生效，一次打开里的全部修改只占 Transmog 的一层撤销记录
+    - 与已选服装撞层的服装排在候选列表后面，并给出提示
+    - 界面文案内置简体中文与英文双语
+
+    需要 Transmog (Fork) 与 Harmony。Choose Your Outfit 为可选项，未安装时只是没有身体线稿。
+
+    界面代码移植自 Choose Your Outfit（作者 OELS），原作品（https://github.com/oelsart/ChooseYourOutfit）与本 mod 均采用 CC BY-NC-SA 4.0 许可。
+
+    源码: https://github.com/codexvn/Rimworld_Mod_TransmogWardrobe
+  </description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>rw.mod.transmog</packageId>
+      <displayName>Transmog (Fork)</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3526934473</steamWorkshopUrl>
+      <downloadUrl>https://github.com/rw-mod/Transmog</downloadUrl>
+    </li>
+  </modDependencies>
+</ModMetaData>

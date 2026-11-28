@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TransmogWardrobe.Title>Transmog appearance: {0}</TransmogWardrobe.Title>
+  <TransmogWardrobe.AllLayers>All layers</TransmogWardrobe.AllLayers>
+  <TransmogWardrobe.NoApparels>No wearable apparel for this body part</TransmogWardrobe.NoApparels>
+  <TransmogWardrobe.Selected>Selected</TransmogWardrobe.Selected>
+  <TransmogWardrobe.NothingSelected>Nothing selected yet. Click apparel on the left, or right-click a body part.</TransmogWardrobe.NothingSelected>
+  <TransmogWardrobe.Edit>Edit color and style</TransmogWardrobe.Edit>
+  <TransmogWardrobe.Remove>Click to remove</TransmogWardrobe.Remove>
+  <TransmogWardrobe.Tip.Search>Filter the apparel list by name.</TransmogWardrobe.Tip.Search>
+  <TransmogWardrobe.Conflict>Overlaps</TransmogWardrobe.Conflict>
+  <TransmogWardrobe.MenuSelected>selected, click to remove</TransmogWardrobe.MenuSelected>
+  <TransmogWardrobe.ConflictsWith>Cannot be worn together with: {0}</TransmogWardrobe.ConflictsWith>
+  <TransmogWardrobe.CannotWear>This pawn has no body part to wear it on.</TransmogWardrobe.CannotWear>
+  <TransmogWardrobe.Tip.ApparelCount>Count on the current map: stored, worn by colonists and held by outfit stands.</TransmogWardrobe.Tip.ApparelCount>
+  <TransmogWardrobe.Tip.BodyPartClick>Left click: show only the apparel that covers this body part.</TransmogWardrobe.Tip.BodyPartClick>
+  <TransmogWardrobe.Tip.BodyPartRightClick>Right click: pick apparel covering this body part.</TransmogWardrobe.Tip.BodyPartRightClick>
+</LanguageData>
